@@ -1,0 +1,9 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>教材程度比對｜Mandarin AI Studio</title><link rel="stylesheet" href="../assets/style.css"></head><body>
+<header><a href="../index.html">← 返回系統首頁</a><h1>教材程度比對</h1><p>提供詞彙程度初步判讀、教學建議及國教院／華語文能力基準查詢入口。</p></header><main><section class="panel"><span class="tag">TEACHER TOOL</span><h2>設定教學需求</h2><label for="words">欲查詢的詞彙（每行一詞）</label><textarea id="words" placeholder="例如：方便
+環境
+退貨
+影響"></textarea><label for="purpose">使用目的</label><select id="purpose"><option>教材選詞</option><option>課程分級</option><option>閱讀文本分析</option><option>測驗命題</option></select><button onclick="generate()">生成教學內容</button><button id="copy" class="secondary" onclick="copyResult()" disabled>複製結果</button></section>
+<section class="panel"><h2>生成結果</h2><p class="note">請檢查產出內容是否符合課程目標、學生程度與實際語境。</p><div id="result" class="output">填寫上方資料後，按「生成教學內容」。</div></section>
+</main><footer>Mandarin AI Studio · 教材程度比對</footer><script>function generate(){const v={words:document.getElementById("words").value,purpose:document.getElementById("purpose").value};const out="請協助教師初步分析以下華語詞彙：\n__PLACEHOLDER_words__\n用途：__PLACEHOLDER_purpose__\n\n請以表格列出詞彙、詞性、核心義、可能的學習難點、建議先備詞彙、適合的教學情境，以及初步程度判斷。重要：若無法核實官方級別，請標示「待查證」，不可捏造 TOCFL、CEFR 或國教院級別。請提供可供教師進一步核對的官方資源名稱與查詢線索。";let result=out;result=result.replaceAll("__PLACEHOLDER_words__",v["words"]);result=result.replaceAll("__PLACEHOLDER_purpose__",v["purpose"]);document.getElementById('result').textContent=result;document.getElementById('copy').disabled=false;}
+function copyResult(){navigator.clipboard.writeText(document.getElementById('result').textContent).then(()=>alert('已複製到剪貼簿'));}
+</script></body></html>

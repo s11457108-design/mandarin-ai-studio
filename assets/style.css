@@ -1,0 +1,13 @@
+
+:root{--navy:#173b58;--blue:#2f6f91;--ink:#20303b;--muted:#657784;--bg:#f3f6f8;--line:#dce5ea;--white:#fff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Noto Sans TC",sans-serif;line-height:1.65}
+header{background:linear-gradient(120deg,#173b58,#2d6b86);color:white;padding:28px max(20px,calc((100% - 1080px)/2))}
+header a{color:#eaf5fb;text-decoration:none;font-size:14px}header h1{margin:12px 0 4px;font-size:clamp(24px,4vw,34px)}header p{margin:0;color:#d8e8f0}
+main{max-width:1080px;margin:26px auto;padding:0 18px 50px}.panel{background:white;border:1px solid var(--line);border-radius:16px;padding:22px;margin:16px 0;box-shadow:0 4px 18px #173b5808}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}.tool{display:block;background:white;border:1px solid var(--line);border-radius:14px;padding:18px;text-decoration:none;color:var(--ink);transition:.15s}.tool:hover{border-color:var(--blue);transform:translateY(-2px)}.tool b{display:block;color:var(--navy);font-size:18px}.tool span{font-size:13px;color:var(--muted)}
+label{display:block;font-weight:650;margin:12px 0 5px}input,select,textarea{width:100%;padding:11px 12px;border:1px solid #cbd7de;border-radius:9px;font:inherit;background:white;color:var(--ink)}textarea{min-height:105px;resize:vertical}
+button,.button{border:0;border-radius:9px;padding:11px 16px;background:var(--navy);color:white;font:inherit;font-weight:650;cursor:pointer;text-decoration:none;display:inline-block;margin:12px 8px 0 0}button.secondary,.button.secondary{background:#e8eff3;color:var(--navy)}button:hover{filter:brightness(1.08)}
+.output{white-space:pre-wrap;background:#f7fafb;border:1px solid var(--line);border-radius:10px;padding:16px;min-height:130px;margin-top:14px}
+.note{font-size:13px;color:var(--muted)}.tag{display:inline-block;background:#e8f1f5;color:#24546d;border-radius:20px;padding:3px 10px;font-size:12px}
+footer{text-align:center;color:var(--muted);font-size:12px;padding:25px}
+@media(max-width:600px){header{padding:22px 18px}.panel{padding:16px}}
